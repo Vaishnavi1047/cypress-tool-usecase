@@ -1,0 +1,24 @@
+{
+  "name": "cypress-tool-usecase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vaishnavi1047/cypress-tool-usecase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vaishnavi1047/cypress-tool-usecase/issues"
+  },
+  "homepage": "https://github.com/Vaishnavi1047/cypress-tool-usecase#readme",
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  }
+}
